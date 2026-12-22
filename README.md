@@ -18,9 +18,20 @@ Ese es el tipo de trabajo que hago en auditorías técnicas, proyectos de modern
 
 ## Productos que construyo
 
-- [OrkestCloud](https://orkestcloud.ar) — Consultar datos de la operación para tomar decisiones de negocio.
-- [Collabai](https://collabai.ar) — Ayudar a fundadores a contrastar sus decisiones con la evidencia disponible.
-- [Koliakos Club](https://koliakos.ar) — Conectar comercios locales con personas que buscan ahorrar.
+<table>
+<tr>
+<td width="48%"><a href="https://orkestcloud.ar"><img src="assets/orkestcloud.jpg" alt="OrkestCloud y su panel de demostración" width="100%"></a></td>
+<td><a href="https://orkestcloud.ar"><strong>OrkestCloud</strong></a><br>Consultá datos de tu operación para tomar decisiones de negocio.</td>
+</tr>
+<tr>
+<td width="48%"><a href="https://collabai.ar"><img src="assets/collabai.jpg" alt="Collabai y el contexto de una decisión" width="100%"></a></td>
+<td><a href="https://collabai.ar"><strong>Collabai</strong></a><br>Contrastá las decisiones de tu startup con la evidencia y el contexto de tu equipo.</td>
+</tr>
+<tr>
+<td width="48%"><a href="https://koliakos.ar"><img src="assets/koliakos.jpg" alt="Koliakos Club y su buscador de beneficios" width="100%"></a></td>
+<td><a href="https://koliakos.ar"><strong>Koliakos Club</strong></a><br>Encontrá beneficios en comercios de tu barrio y sumate a compras en grupo.</td>
+</tr>
+</table>
 
 ## Juegos
 
