@@ -12,6 +12,10 @@ Tomaría los últimos cinco cambios que llegaron tarde y separaría el tiempo de
 
 Ese es el tipo de trabajo que hago en auditorías técnicas, proyectos de modernización y acompañamientos como Fractional CTO.
 
+## Guía práctica
+
+[Diagnóstico técnico para decidir qué corregir primero](https://github.com/hteijiz/technical-due-diligence) · Diez preguntas para revisar con tu equipo, un caso de recuperación de pedidos y una plantilla para documentar la decisión.
+
 ## Productos que construyo
 
 - [OrkestCloud](https://orkestcloud.ar) — Consultar datos de la operación para tomar decisiones de negocio.
