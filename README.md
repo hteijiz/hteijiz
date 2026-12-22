@@ -22,6 +22,12 @@ Ese es el tipo de trabajo que hago en auditorías técnicas, proyectos de modern
 - [Collabai](https://collabai.ar) — Ayudar a fundadores a contrastar sus decisiones con la evidencia disponible.
 - [Koliakos Club](https://koliakos.ar) — Conectar comercios locales con personas que buscan ahorrar.
 
+## Juegos
+
+[**Martian Robots**](https://github.com/hteijiz/martian-robots) · De un desafío de programación a un juego 2D de exploración marciana. Por ahora está disponible el repositorio del desafío original.
+
+[Ver todos mis juegos en GitHub](https://github.com/search?q=user%3Ahteijiz+topic%3Ahteijiz-juegos+is%3Apublic&type=repositories)
+
 ## Contacto
 
 Si estás evaluando una inversión tecnológica o necesitás una segunda opinión, [contame qué decisión tenés por delante](https://hugoteijiz.ar/es?utm_source=github&utm_medium=profile&utm_campaign=consultoria).
