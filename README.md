@@ -6,10 +6,12 @@ Ayudo a empresas a decidir qué conviene conservar, qué modernizar y dónde val
 
 ## ¿Qué decisión tenés por delante?
 
-Elegí una pregunta para probar cómo trabajo. Cada proyecto incluye un caso o una guía gratuita que podés usar con tu equipo.
+Elegí una pregunta para probar cómo trabajo. Las dos primeras guías incluyen un skill, un caso resuelto y un laboratorio en Python con datos de ejemplo. Podés correrlos sin claves de API.
 
 | Área | Pregunta | Recurso |
 | --- | --- | --- |
+| Arquitectura | ¿Cuándo conviene cambiar de stack y cuánto cuesta operarlo durante dos años? | [Selección de stack tecnológico](https://github.com/hteijiz/tech-stack-selection) |
+| IA aplicada | ¿Qué modelo resuelve mejor las excepciones y cuánto cuesta cada caso resuelto? | [Selección de modelos de lenguaje](https://github.com/hteijiz/llm-selection) |
 | Dirección tecnológica | ¿Qué proyecto postergamos si el equipo no llega a todo? | [Fractional CTO Lite](https://github.com/hteijiz/fractional-cto-lite) |
 | Modernización | Si volvemos a la versión anterior, ¿qué pasa con las facturas ya emitidas? | [Legacy Risk Scan Lite](https://github.com/hteijiz/legacy-risk-scan-lite) |
 | Auditoría técnica | ¿Qué conviene corregir primero y con qué evidencia? | [Technical Due Diligence](https://github.com/hteijiz/technical-due-diligence) |
