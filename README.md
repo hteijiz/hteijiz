@@ -4,6 +4,18 @@
 
 Ayudo a empresas a decidir qué conviene conservar, qué modernizar y dónde vale la pena invertir en tecnología. Llevo más de 25 años construyendo software y liderando equipos en Latinoamérica, en roles que incluyen CTO y CIO.
 
+## ¿Qué decisión tenés por delante?
+
+Elegí una pregunta para probar cómo trabajo. Cada proyecto incluye un caso o una guía gratuita que podés usar con tu equipo.
+
+| Área | Pregunta | Recurso |
+| --- | --- | --- |
+| Dirección tecnológica | ¿Qué proyecto postergamos si el equipo no llega a todo? | [Fractional CTO Lite](https://github.com/hteijiz/fractional-cto-lite) |
+| Modernización | Si volvemos a la versión anterior, ¿qué pasa con las facturas ya emitidas? | [Legacy Risk Scan Lite](https://github.com/hteijiz/legacy-risk-scan-lite) |
+| Auditoría técnica | ¿Qué conviene corregir primero y con qué evidencia? | [Technical Due Diligence](https://github.com/hteijiz/technical-due-diligence) |
+| Emprendimiento | ¿Qué supuesto vale la pena validar antes de invertir en el producto? | [Collabai Lite](https://github.com/hteijiz/collabai-lite) |
+| Desarrollo profesional | ¿Qué habilidad necesito practicar para resolver mejor mi próximo caso? | [Academy Lite](https://github.com/hteijiz/academy-lite) |
+
 ## Cómo encaro una decisión de arquitectura
 
 Si un equipo me dice «tenemos que pasar a microservicios», mi primera pregunta es **¿qué cambio de negocio hoy les cuesta demasiado entregar?**
@@ -12,9 +24,12 @@ Tomaría los últimos cinco cambios que llegaron tarde y separaría el tiempo de
 
 Ese es el tipo de trabajo que hago en auditorías técnicas, proyectos de modernización y acompañamientos como Fractional CTO.
 
-## Guía práctica
+[Conocé mis servicios de consultoría](https://hugoteijiz.ar/es/what-i-do?utm_source=github&utm_medium=profile&utm_campaign=consultoria)
 
-[Diagnóstico técnico para decidir qué corregir primero](https://github.com/hteijiz/technical-due-diligence) · Diez preguntas para revisar con tu equipo, un caso de recuperación de pedidos y una plantilla para documentar la decisión.
+## Lo que escribo en LinkedIn
+
+- [Una de cal y una de arena](https://www.linkedin.com/newsletters/una-de-cal-y-una-de-arena-7451968561893425152/) · En español. Analizo qué salió bien, qué salió mal y qué podemos aprender de las decisiones de negocio y tecnología.
+- [Beyond the Build](https://www.linkedin.com/newsletters/beyond-the-build-7510705998207291393/) · In English. I write about software, AI and how engineering teams make decisions when building is no longer the bottleneck.
 
 ## Productos que construyo
 
